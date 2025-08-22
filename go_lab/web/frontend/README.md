@@ -1,0 +1,1 @@
+# React Frontend Placeholder for Go-lab Collaboration App

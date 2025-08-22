@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  go_lab_server:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8080:8080"
+    restart: always
